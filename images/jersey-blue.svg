@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="jersey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="28" fill="url(#bg)"/>
+  <g transform="translate(300,300)">
+    <path d="M-95,-150 L-70,-165 L-30,-140 L0,-185 L30,-140 L70,-165 L95,-150 L110,-95 L70,-75 L70,40 C70,120 40,160 0,175 C-40,160 -70,120 -70,40 L-70,-75 L-110,-95 Z" fill="url(#jersey)"/>
+    <path d="M-95,-150 L-110,-95 L-70,-75 L-70,40" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="5"/>
+    <path d="M95,-150 L110,-95 L70,-75 L70,40" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="5"/>
+    <path d="M-30,-140 L0,-185 L30,-140 L18,-118 L0,-128 L-18,-118 Z" fill="#dbeafe"/>
+    <text x="0" y="30" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="120" font-weight="900" fill="#ffffff">7</text>
+    <text x="0" y="-52" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" letter-spacing="6" fill="#ffffff">MATE</text>
+  </g>
+</svg>
