@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mgom — Best Quality Jerseys | $9.9 Each, Dropshipping &amp; Custom Printing</title>
+<meta name="description" content="Football jerseys $9.9 each. 1 pc OK. Dropshipping & custom printing. Ships from Guangzhou, China. Contact us on WhatsApp.">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="announce" id="announce"></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#" id="logo">Mgom</a>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search jerseys… e.g. Arsenal 26-27" autocomplete="off">
+    </div>
+    <a class="wa-btn" id="waTop" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <nav class="cats wrap" id="cats" aria-label="Categories"></nav>
+  <nav class="subcats wrap" id="subcats" aria-label="Subcategories"></nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1 id="heroTitle">Best Quality Jerseys</h1>
+    <p class="price-banner">$9.9 each &middot; 1 pc OK &middot; Dropshipping &amp; Custom Printing &middot; Ships from Guangzhou</p>
+    <p id="heroSub"></p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="bar">
+    <span id="resultInfo">Loading catalog…</span>
+    <span class="spacer"></span>
+    <label class="sort">Sort
+      <select id="sort">
+        <option value="new">Newest first</option>
+        <option value="title">Title A–Z</option>
+        <option value="photos">Most photos</option>
+      </select>
+    </label>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="more"><button id="moreBtn" hidden>Load more</button></div>
+  <p class="empty" id="empty" hidden>No products found. Try another keyword, or ask us on WhatsApp — we may have it in stock.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p id="tagline"></p>
+    <p id="footerText"></p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="close" id="closeBtn" aria-label="Close">&times;</button>
+    <div class="gallery">
+      <img id="mainImg" alt="" referrerpolicy="no-referrer">
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+    <div class="detail">
+      <h2 id="dTitle"></h2>
+      <p class="d-price" id="dPrice"></p>
+      <p class="d-meta" id="dMeta"></p>
+      <div class="d-desc" id="dDesc"></div>
+      <a class="wa-big" id="dWa" target="_blank" rel="noopener">Order / Ask on WhatsApp</a>
+      <p class="d-note">$9.9 each &middot; 1 pc OK &middot; custom name &amp; number printing available &middot; ships from Guangzhou</p>
+    </div>
+  </div>
+</div>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+<script src="assets/app.js"></script>
+</body>
+</html>
