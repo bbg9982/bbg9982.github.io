@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#e9edf1"/>
+<g fill="none" stroke="#9fb0bd" stroke-width="10" stroke-linejoin="round">
+<path d="M225 150 L150 185 L185 265 L225 245 L225 455 L375 455 L375 245 L415 265 L450 185 L375 150 Q300 195 225 150 Z" fill="#f7f9fb"/>
+</g>
+<text x="300" y="345" font-family="Arial,sans-serif" font-size="92" font-weight="bold" fill="#7d8f9d" text-anchor="middle">9.9</text>
+<text x="300" y="510" font-family="Arial,sans-serif" font-size="26" fill="#7d8f9d" text-anchor="middle">Photo on WhatsApp</text>
+</svg>
